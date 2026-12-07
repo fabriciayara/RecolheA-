@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recolhe Aí — Case de UX/UI | Yara Fabricia</title>
+<meta name="description" content="Estudo de caso conceitual de UX/UI: Recolhe Aí, um app que mostra como preparar cada item e quais pontos de coleta aceitam o seu material. Por Yara Fabricia.">
+<meta property="og:title" content="Recolhe Aí — Case de UX/UI">
+<meta property="og:description" content="Descartar certo sem sair de casa à toa: pontos de coleta que informam o que aceitam, se estão funcionando e para onde vai o material.">
+<meta property="og:image" content="img/final-ponto.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="wrap nav-row">
+    <a href="https://portfolioyarauxuidesign.vercel.app">&larr; Portfólio</a>
+    <span class="nav-brand">Recolhe Aí</span>
+    <div class="nav-links">
+      <a href="#pesquisa">Pesquisa</a>
+      <a href="#solucao">Solução</a>
+      <a href="#telas">Telas</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="eyebrow">Estudo de caso · UX/UI Design</div>
+    <h1>Recolhe <span>Aí</span></h1>
+    <p class="hero-lede">Um app para descartar certo sem sair de casa à toa: mostra como preparar cada item e quais pontos de coleta aceitam o seu material, se estão abertos e quando a informação foi atualizada.</p>
+    <dl class="meta">
+      <div><dt>Papel</dt><dd>Pesquisa, UX e UI (projeto individual)</dd></div>
+      <div><dt>Período</dt><dd>Nov–Dez 2026</dd></div>
+      <div><dt>Ferramentas</dt><dd>Figma, FigJam</dd></div>
+      <div><dt>Plataforma</dt><dd>App mobile (390 × 844)</dd></div>
+    </dl>
+    <div class="btns">
+      <a class="btn btn-primary" href="https://www.figma.com/proto/nQvDQ0OBwMxPYvPhWSeCBP/Recolhe-Ai?node-id=17-808&amp;page-id=17%3A807&amp;starting-point-node-id=17%3A808&amp;scaling=scale-down" target="_blank" rel="noopener">Abrir o protótipo</a>
+      <a class="btn btn-ghost" href="#telas">Ver as telas</a>
+    </div>
+    <div class="note" role="note">
+      <span aria-hidden="true">⚠️</span>
+      <div><strong>Projeto conceitual.</strong> Não fiz entrevistas nem testes com pessoas reais. A pesquisa usa dados públicos, 25 relatos de moradores e usuários de apps, análise de concorrentes, uma proto-persona e avaliação heurística. As decisões são hipóteses a validar.</div>
+    </div>
+    <nav class="toc" aria-label="Seções do case">
+      <a href="#contexto">Contexto</a>
+      <a href="#pesquisa">Pesquisa</a>
+      <a href="#persona">Persona</a>
+      <a href="#problema">Problema</a>
+      <a href="#solucao">Solução</a>
+      <a href="#fluxo">Fluxo e escopo</a>
+      <a href="#evolucao">Wireframe à interface final</a>
+      <a href="#identidade">Identidade visual</a>
+      <a href="#avaliacao">Avaliação</a>
+      <a href="#telas">Telas finais</a>
+      <a href="#aprendizados">Aprendizados</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section id="contexto">
+    <div class="section-label">01 · Contexto</div>
+    <h2>Querer descartar certo não basta</h2>
+    <div class="stats">
+      <div class="stat"><b>8,8%</b><span>dos resíduos urbanos foram para a reciclagem de materiais secos em 2025</span></div>
+      <div class="stat"><b>21,5 mi t</b><span>ainda acabaram em lixões, valas e vazadouros a céu aberto</span></div>
+      <div class="stat"><b>30,5%</b><span>de tudo o que foi para destinação final</span></div>
+    </div>
+    <p class="sources">Fonte: Abrema, Panorama dos Resíduos Sólidos no Brasil 2026, divulgado em 07/12/2026 (<a href="https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/aterros-sanitarios-no-pais-tem-potencial-de-atender-90-da-populacao" target="_blank" rel="noopener">Agência Brasil</a>, <a href="https://acritica.net/noticias/brasil-fecha-mais-de-400-lixoes-mas-ainda-descarta-215-milhoes-de-toneladas-irregularmente/" target="_blank" rel="noopener">A Crítica</a>).</p>
+    <p>O problema não é só falta de interesse: muita gente quer fazer certo e trava na informação. Ela está espalhada entre prefeitura, empresas e sites, e muitas vezes desatualizada.</p>
+    <p>Por isso escolhi como público as pessoas "intencionadas": quem já quer descartar certo, mas não sabe onde levar nem como preparar o material.</p>
+    <p><strong>Pergunta do projeto:</strong> como fazer a pessoa confiar que vale a pena separar, e que o ponto de coleta vai receber o material dela?</p>
+  </section>
+
+  <section id="pesquisa">
+    <div class="section-label">02 · Pesquisa</div>
+    <h2>25 relatos e 6 hipóteses</h2>
+    <p>Comecei com 6 hipóteses e fui atrás do que as pessoas já dizem publicamente: avaliações da App Store e do Google Maps (ecopontos), posts do Reddit e reportagens locais. Juntei 25 relatos numa planilha e classifiquei cada um por hipótese.</p>
+
+    <div class="stats">
+      <div class="stat"><b>25</b><span>relatos analisados</span></div>
+      <div class="stat"><b>6</b><span>hipóteses: 2 confirmadas, 1 com ressalva, 2 parciais e 1 sem evidência</span></div>
+      <div class="stat"><b>2 e 1</b><span>avaliações em dois apps de reciclagem brasileiros: sinal de pouca adoção</span></div>
+    </div>
+
+    <h3>O que os relatos disseram sobre cada hipótese</h3>
+    <ul class="hyp">
+      <li><span><strong>H6</strong> · As pessoas desconfiam que o material "vai tudo misturado"</span><span class="verdict v-ok">Confirmada, a mais forte</span></li>
+      <li><span><strong>H3</strong> · As pessoas não sabem preparar o material</span><span class="verdict v-ok">Confirmada</span></li>
+      <li><span><strong>H5</strong> · Um benefício prático motiva mais que o ambiental</span><span class="verdict v-part">Com ressalva: só um app</span></li>
+      <li><span><strong>H1</strong> · A dúvida é "onde levo". Na verdade: "o ponto aceita o meu material?"</span><span class="verdict v-part">Parcial</span></li>
+      <li><span><strong>H2</strong> · Pontos e apps ficam sem manutenção</span><span class="verdict v-part">Parcial</span></li>
+      <li><span><strong>H4</strong> · As pessoas não sabem o dia do caminhão</span><span class="verdict v-no">Sem evidência, saiu da v1</span></li>
+    </ul>
+
+    <figure class="board">
+      <a href="img/evidencias.png" target="_blank" rel="noopener"><img src="img/evidencias.png" alt="Post-its de evidências agrupados por hipótese no FigJam, coloridos pelo resultado" loading="lazy" width="1980" height="1437"></a>
+      <figcaption>Evidências por hipótese no FigJam.</figcaption>
+    </figure>
+
+    <blockquote>
+      "Eu quero descartar de uma maneira consciente [...] e aí eu chego lá e não pode."
+      <cite>Morador de Campo Grande/MS (Campo Grande News, 2023)</cite>
+    </blockquote>
+    <blockquote>
+      "O local não tem ninguém para receber, não tem placa e sem nenhuma informação."
+      <cite>Avaliação de ecoponto no Google Maps, Boituva/SP, nota 1 (07/2026)</cite>
+    </blockquote>
+
+    <p><strong>Priorização:</strong> o foco da v1 virou a <strong>confiança no ponto de coleta</strong> (H6 + H1 + H2): o que o ponto aceita, se está funcionando, quando a informação foi atualizada e para onde o material vai depois.</p>
+  </section>
+
+  <section id="persona">
+    <div class="section-label">03 · Proto-persona</div>
+    <h2>Fernanda Oliveira, 32 anos</h2>
+    <p>Arquiteta, mora em apartamento em Sorocaba/SP, usa muito o celular, tem pouco tempo livre e descarta o lixo duas vezes por semana. É uma proto-persona: uma hipótese montada a partir dos relatos, não validada com usuários.</p>
+    <blockquote>"Eu quero fazer certo, mas não quero sair de casa à toa."</blockquote>
+    <div class="cards">
+      <div class="card"><span class="tag">Frustrações</span><p>Não sabe o que fazer com caixa de pizza, embalagens de shampoo e restos de comida; já foi a um ecoponto que não aceitou o material; achou um ponto sem placa e sem ninguém; desconfia que "vai tudo misturado no caminhão".</p></div>
+      <div class="card"><span class="tag">Motivação</span><p>Fazer a parte dela, e melhor ainda se tiver algum benefício prático.</p></div>
+    </div>
+    <figure class="board narrow">
+      <a href="img/persona.png" target="_blank" rel="noopener"><img src="img/persona.png" alt="Proto-persona Fernanda Oliveira no FigJam" loading="lazy" width="1000" height="831"></a>
+      <figcaption>Proto-persona no FigJam.</figcaption>
+    </figure>
+  </section>
+
+  <section id="problema">
+    <div class="section-label">04 · Definição</div>
+    <h2>O problema</h2>
+    <div class="problem">
+      <p>"Fernanda precisa saber, antes de sair de casa, se um ponto de coleta aceita o material dela e está funcionando, e como preparar cada item, porque já perdeu viagens a pontos que recusaram o material ou estavam abandonados. Por isso, desconfia que o esforço de separar não vale a pena."</p>
+    </div>
+    <div class="cards">
+      <div class="card"><span class="tag">Como poderíamos 1</span><h4>Antes de sair</h4><p>...mostrar, antes de sair de casa, o que cada ponto aceita e se ele está funcionando?</p></div>
+      <div class="card"><span class="tag">Como poderíamos 2</span><h4>Depois do descarte</h4><p>...mostrar para onde o material vai, para que ela confie que vale a pena separar?</p></div>
+      <div class="card"><span class="tag">Como poderíamos 3</span><h4>Na hora de separar</h4><p>...ensinar a preparar o material na hora do descarte?</p></div>
+      <div class="card"><span class="tag">Proposta de valor</span><p>Para quem quer descartar corretamente e não sabe por onde começar, o Recolhe Aí mostra como separar cada item e onde levar, com pontos que informam o que aceitam e se estão funcionando. Diferente de outros buscadores, mostra também o que acontece com o material depois.</p></div>
+    </div>
+  </section>
+
+  <section id="solucao">
+    <div class="section-label">05 · Solução</div>
+    <h2>Confiança do item até o destino</h2>
+    <p>O conceito responde às 3 perguntas em um só fluxo, do "o que faço com isso?" até "para onde foi?":</p>
+    <div class="screens">
+      <figure class="screen"><img src="img/final-ficha.png" alt="Ficha do item caixa de pizza com o passo a passo para preparar" loading="lazy" width="780" height="1688"><figcaption><strong>Ficha do item (CP3)</strong><br>Diz se o item recicla, recicla em parte ou não recicla, e mostra como preparar.</figcaption></figure>
+      <figure class="screen"><img src="img/final-ponto.png" alt="Detalhes do ponto com o que aceita, o que não aceita, horário e data de atualização" loading="lazy" width="780" height="1688"><figcaption><strong>Ponto confiável (CP1)</strong><br>O que aceita e não aceita, se está aberto e "atualizado há 2 dias · confirmado por 3 pessoas".</figcaption></figure>
+      <figure class="screen"><img src="img/final-agora.png" alt="Tela O que acontece agora com a linha do tempo do material" loading="lazy" width="780" height="1688"><figcaption><strong>O que acontece agora (CP2)</strong><br>Uma linha do tempo mostra o caminho do material até virar produto de novo.</figcaption></figure>
+    </div>
+  </section>
+
+  <section id="fluxo">
+    <div class="section-label">06 · Fluxo, arquitetura e escopo</div>
+    <h2>Do "o que faço com isso?" ao descarte</h2>
+    <p><strong>Fluxo do usuário:</strong> busca o item, abre a ficha, vê se é reciclável (se não, lixo comum ou compostagem) e como preparar, encontra os pontos que aceitam, confere se está aberto, vê os detalhes e a rota. Se o ponto não confere, reporta o problema e volta. Depois do descarte, vê o que acontece com o material.</p>
+    <figure class="board narrow">
+      <a href="img/fluxo.png" target="_blank" rel="noopener"><img src="img/fluxo.png" alt="Fluxo do usuário da busca do item até o que acontece depois do descarte, com os desvios" loading="lazy" width="1193" height="2000"></a>
+      <figcaption>Fluxo da Fernanda no FigJam.</figcaption>
+    </figure>
+
+    <h3>Arquitetura (sitemap)</h3>
+    <p>4 abas: Início (busca, categorias, mais buscados), Pontos (mapa e lista, filtros, detalhes, rota), Guia (como preparar, mitos e verdades) e Perfil (bairro e acessibilidade).</p>
+    <figure class="board">
+      <a href="img/sitemap.png" target="_blank" rel="noopener"><img src="img/sitemap.png" alt="Sitemap com as abas Início, Pontos, Guia e Perfil" loading="lazy" width="1981" height="1140"></a>
+      <figcaption>Sitemap.</figcaption>
+    </figure>
+
+    <h3>Escopo com MoSCoW</h3>
+    <table class="ba">
+      <thead><tr><th>Prioridade</th><th>O que entrou</th></tr></thead>
+      <tbody>
+        <tr><td>Must</td><td>Busca e ficha do item, pontos com "aberto agora", detalhes do ponto, reportar problema, "o que acontece agora"</td></tr>
+        <tr><td>Should</td><td>Guia, categorias e mais buscados, rota pelo Google Maps ou Waze</td></tr>
+        <tr><td>Could</td><td>Perfil com bairro, pontos que pagam pelos recicláveis, conta opcional, cadastro de pontos com verificação</td></tr>
+        <tr><td>Won't (v1)</td><td>Coleta em casa por recicladores (virou conceito v2), informar se a rua tem coleta seletiva, gamificação</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="evolucao">
+    <div class="section-label">07 · Do wireframe à interface final</div>
+    <h2>Como as telas evoluíram</h2>
+    <p>Desenhei primeiro as 6 telas do Must em cinza, para validar a estrutura antes de pensar em cor. Depois vieram as telas Should e Could, e o protótipo chegou a 27 telas e 1 diálogo. Duas decisões vieram direto da pesquisa:</p>
+    <ul>
+      <li>O detalhe do ponto separa <strong>"Aceita"</strong> e <strong>"Não aceita"</strong> em chips, porque a frustração mais concreta era chegar no ecoponto e o material ser recusado (H1).</li>
+      <li>A pergunta "A sua rua tem coleta seletiva?" virou só um aviso, porque não havia evidência para essa funcionalidade (H4).</li>
+    </ul>
+
+    <div class="evo-row">
+      <h3>Wireframe</h3>
+      <div class="screens">
+        <figure class="screen"><img src="img/wire-inicio.png" alt="Wireframe da tela inicial" loading="lazy" width="390" height="844"><figcaption>Início</figcaption></figure>
+        <figure class="screen"><img src="img/wire-ficha.png" alt="Wireframe da ficha do item" loading="lazy" width="390" height="844"><figcaption>Ficha do item</figcaption></figure>
+        <figure class="screen"><img src="img/wire-ponto.png" alt="Wireframe dos detalhes do ponto" loading="lazy" width="390" height="844"><figcaption>Detalhes do ponto</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="evo-row">
+      <h3>Interface final</h3>
+      <div class="screens">
+        <figure class="screen"><img src="img/final-inicio.png" alt="Interface final da tela inicial" loading="lazy" width="780" height="1688"><figcaption>Início</figcaption></figure>
+        <figure class="screen"><img src="img/final-ficha.png" alt="Interface final da ficha do item" loading="lazy" width="780" height="1688"><figcaption>Ficha do item</figcaption></figure>
+        <figure class="screen"><img src="img/final-ponto.png" alt="Interface final dos detalhes do ponto" loading="lazy" width="780" height="1688"><figcaption>Detalhes do ponto</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="identidade">
+    <div class="section-label">08 · Identidade visual e tokens</div>
+    <h2>Petróleo e folha</h2>
+    <p>Criei variáveis no Figma com dois modos, <strong>Wireframe</strong> (cinza, Inter) e <strong>Interface final</strong> (cores, Nunito). As telas da interface final são as mesmas do wireframe com outro modo ativo, então um ajuste no componente vale para as duas fases.</p>
+    <p>Comparei duas direções e escolhi <strong>Petróleo e folha</strong>. O petróleo passa confiança, que é o foco do produto, e não se confunde com as cores da coleta seletiva: o verde, por exemplo, é a cor do vidro. A Nunito, com cantos arredondados, deixa o tom amigável sem perder a leitura.</p>
+    <div class="palette six">
+      <div class="swatch"><i style="background:#0F5C5C"></i><div><b>Primária</b><span>#0F5C5C · 7,8:1</span></div></div>
+      <div class="swatch"><i style="background:#A6D65A"></i><div><b>Destaque</b><span>#A6D65A · texto escuro</span></div></div>
+      <div class="swatch"><i style="background:#F5F7F2"></i><div><b>Fundo</b><span>#F5F7F2</span></div></div>
+      <div class="swatch"><i style="background:#13201E"></i><div><b>Texto</b><span>#13201E · 15,5:1</span></div></div>
+      <div class="swatch"><i style="background:#4F5D5A"></i><div><b>Texto secundário</b><span>#4F5D5A · 6,4:1</span></div></div>
+      <div class="swatch"><i style="background:#1E6B45"></i><div><b>Sucesso</b><span>#1E6B45 · 6,5:1</span></div></div>
+    </div>
+    <p class="caption">O destaque verde-folha aparece em selos e códigos, sempre com texto escuro (9,9:1).</p>
+    <div class="type-sample" aria-label="Escala tipográfica Nunito">
+      <span class="t24">Nunito 24 · Título da tela</span>
+      <span class="t18">Nunito 18 · Título de seção</span>
+      <span class="t16">Nunito 16 · Corpo e título de card</span>
+      <span class="t12">Nunito 12 · Legenda</span>
+    </div>
+    <p>As cores das categorias seguem o padrão das lixeiras de coleta seletiva (Resolução CONAMA 275/2001) e aparecem só nos ícones: azul para papel, vermelho para plástico, verde para vidro, amarelo para metal e marrom para orgânico.</p>
+    <figure class="board narrow">
+      <a href="img/identidade.png" target="_blank" rel="noopener"><img src="img/identidade.png" alt="Prancha da direção visual Petróleo e folha no Figma, com cores, tipografia e exemplos de componentes" loading="lazy" width="720" height="1119"></a>
+      <figcaption>Direção escolhida no Figma.</figcaption>
+    </figure>
+  </section>
+
+  <section id="avaliacao">
+    <div class="section-label">09 · Avaliação</div>
+    <h2>15 problemas, 9 corrigidos</h2>
+    <p>Sem participantes para teste, fiz uma avaliação heurística (as 10 heurísticas de Nielsen) e uma revisão de acessibilidade (WCAG 2.2) do protótipo. Encontrei 15 problemas: 2 graves, 7 médios e 6 leves. Corrigi os graves e os médios.</p>
+    <table class="ba">
+      <thead><tr><th>Antes</th><th>Depois</th></tr></thead>
+      <tbody>
+        <tr><td>Card de ponto fechado com opacidade: texto com contraste de 2,75:1</td><td>Card sem opacidade e status "Fechado" em texto</td></tr>
+        <tr><td>Borda dos campos com 1,53:1, quase invisível</td><td>Novo token de borda de campo, com 4,4:1</td></tr>
+        <tr><td>Voltar e abas do menu com menos de 44 px de área de toque</td><td>Todas as áreas de toque com 44 px ou mais</td></tr>
+        <tr><td>"Enviar" e "Cancelar coleta" sem nenhum retorno</td><td>Tela de confirmação do relato e diálogo antes de cancelar</td></tr>
+        <tr><td>A busca pulava direto para a ficha</td><td>Tela de resultados da busca</td></tr>
+        <tr><td>Sem estados de erro</td><td>Item não encontrado, nenhum ponto aberto e localização negada</td></tr>
+        <tr><td>Cadastros longos numa tela só</td><td>Cadastros em 2 etapas, com barra de progresso</td></tr>
+      </tbody>
+    </table>
+    <div class="screens four">
+      <figure class="screen"><img src="img/final-busca.png" alt="Tela de resultados da busca" loading="lazy" width="780" height="1688"><figcaption>Resultados da busca</figcaption></figure>
+      <figure class="screen"><img src="img/final-relato.png" alt="Confirmação de relato enviado" loading="lazy" width="780" height="1688"><figcaption>Relato enviado</figcaption></figure>
+      <figure class="screen"><img src="img/final-sem-aberto.png" alt="Estado sem nenhum ponto aberto" loading="lazy" width="780" height="1688"><figcaption>Nenhum ponto aberto</figcaption></figure>
+      <figure class="screen"><img src="img/final-localizacao.png" alt="Estado de localização negada" loading="lazy" width="780" height="1688"><figcaption>Localização negada</figcaption></figure>
+    </div>
+  </section>
+
+  <section id="telas">
+    <div class="section-label">10 · Protótipo e telas finais</div>
+    <h2>Encontrar, conferir e descartar</h2>
+    <div class="screens four">
+      <figure class="screen"><img src="img/final-pontos.png" alt="Lista e mapa de pontos de coleta" loading="lazy" width="780" height="1688"><figcaption>Pontos</figcaption></figure>
+      <figure class="screen"><img src="img/final-rota.png" alt="Rota até o ponto com opções Google Maps e Waze" loading="lazy" width="780" height="1688"><figcaption>Rota</figcaption></figure>
+      <figure class="screen"><img src="img/final-reportar.png" alt="Reportar problema no ponto" loading="lazy" width="780" height="1688"><figcaption>Reportar problema</figcaption></figure>
+      <figure class="screen"><img src="img/final-guia.png" alt="Guia de como preparar os materiais" loading="lazy" width="780" height="1688"><figcaption>Guia</figcaption></figure>
+    </div>
+
+    <h3>Conta opcional e cadastro de pontos</h3>
+    <p>Quem descarta usa o app sem conta. A conta é opcional, e pontos de coleta e recicladores se cadastram com verificação. Pontos que pagam pelos recicláveis entraram como Could, inspirados no benefício prático visto na pesquisa (H5).</p>
+    <div class="screens">
+      <figure class="screen"><img src="img/final-boasvindas.png" alt="Boas-vindas com escolha de perfil e opção de continuar sem conta" loading="lazy" width="780" height="1688"><figcaption>Boas-vindas</figcaption></figure>
+      <figure class="screen"><img src="img/final-cad-ponto.png" alt="Cadastro de ponto de coleta, etapa 1" loading="lazy" width="780" height="1688"><figcaption>Cadastro de ponto</figcaption></figure>
+      <figure class="screen"><img src="img/final-pagam.png" alt="Pontos que pagam pelos recicláveis" loading="lazy" width="780" height="1688"><figcaption>Pontos que pagam</figcaption></figure>
+    </div>
+
+    <div class="proto">
+      <div>
+        <h3 style="margin:0 0 6px">Protótipo navegável</h3>
+        <p>Dois fluxos: o da Fernanda (da busca da caixa de pizza até "o que acontece agora") e o de login e cadastro para os 3 perfis: quem descarta, reciclador e ponto de coleta.</p>
+      </div>
+      <a class="btn btn-primary" href="https://www.figma.com/proto/nQvDQ0OBwMxPYvPhWSeCBP/Recolhe-Ai?node-id=17-808&amp;page-id=17%3A807&amp;starting-point-node-id=17%3A808&amp;scaling=scale-down" target="_blank" rel="noopener">Abrir no Figma</a>
+    </div>
+  </section>
+
+  <section id="aprendizados">
+    <div class="section-label">11 · Aprendizados</div>
+    <h2>O que aprendi e próximos passos</h2>
+    <ul>
+      <li><strong>Hipótese sem evidência sai do escopo.</strong> O "dia do caminhão" parecia óbvio, mas nenhum relato falou dele, então ficou fora da v1.</li>
+      <li><strong>Os dados certos valem mais que muitos dados.</strong> Descartei um dossiê que tinha números que não consegui confirmar nas fontes e fiquei só com o que era verificável.</li>
+      <li><strong>Tokens com modos economizam retrabalho.</strong> Uma variável com os modos Wireframe e Interface final deixou as duas fases ligadas aos mesmos componentes.</li>
+      <li><strong>Avaliar o próprio trabalho com critério.</strong> A revisão heurística achou problemas de contraste e de estados que eu não tinha visto ao desenhar.</li>
+    </ul>
+    <h3>Próximos passos</h3>
+    <ol class="steps">
+      <li>Testar o protótipo com 3 a 5 pessoas que querem descartar certo (o roteiro com 3 tarefas já está pronto).</li>
+      <li>Corrigir os 6 problemas leves da avaliação.</li>
+      <li><strong>Conceito v2, coleta em casa:</strong> recicladores cadastrados e verificados buscam o material separado na casa da pessoa. Para dar segurança, a coleta tem horário marcado, um aviso 1 hora antes e um código ou uma fita no saco, e a pessoa não precisa abrir a porta. Antes de entrar no produto, precisa ser validado com usuários e recicladores.</li>
+      <li>Deixar a pessoa informar se a rua dela tem coleta seletiva.</li>
+    </ol>
+    <div class="screens">
+      <figure class="screen"><img src="img/final-coleta.png" alt="Conceito v2: agendar coleta em casa" loading="lazy" width="780" height="1688"><figcaption>Conceito v2: agendar coleta</figcaption></figure>
+      <figure class="screen"><img src="img/final-agendada.png" alt="Conceito v2: coleta agendada com código e reciclador" loading="lazy" width="780" height="1688"><figcaption>Conceito v2: coleta agendada</figcaption></figure>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; 2026 Yara Fabricia · Projeto conceitual de estudo</span>
+    <span><a href="https://portfolioyarauxuidesign.vercel.app">Voltar ao portfólio</a> · <a href="mailto:yarafabricia.ux@gmail.com">yarafabricia.ux@gmail.com</a></span>
+  </div>
+</footer>
+
+</body>
+</html>
